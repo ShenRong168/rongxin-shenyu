@@ -3454,9 +3454,18 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "你在沙發上累得睡著了。\n他踮著腳，把小毯子拉到你的肩膀，還輕輕拍了兩下。\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/covering-blanket-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/covering-blanket-reel-final.mp4",
+      "publishedAt": "2026-11-30T04:32:00.179Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "18146572999520902"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-02-drawing-beside-you-instagram",
@@ -3469,5 +3478,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/drawing-beside-you-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-11-29T13:01:27.142Z"
+  "lastRunAt": "2026-11-30T04:31:28.204Z"
 }
