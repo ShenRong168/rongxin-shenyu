@@ -3415,9 +3415,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "明明不是你的錯，\n話一出口，還是先說了一句「對不起」。\n\n怕對方不高興。\n怕場面變僵。\n怕自己成為麻煩。\n\n你不是軟弱。\n你只是很早就學會，先把氣氛顧好。\n\n下次可以試試，\n先停一秒，再決定要不要道歉。\n\n你最近一次不必道歉，卻還是說了，是什麼事？\n留言打「有」或「常常這樣」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/apologize-first-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/apologize-first-quote.png",
+      "publishedAt": "2026-12-01T13:02:10.288Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122133789879372954",
+            "post_id": "1230312726828490_122133789903372954"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-03-quiet-after-gathering-facebook",
@@ -3508,5 +3518,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/pretend-phone-call-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-11-30T04:31:28.204Z"
+  "lastRunAt": "2026-12-01T13:02:04.191Z"
 }
