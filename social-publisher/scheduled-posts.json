@@ -3483,9 +3483,18 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "你在桌前忙，他不吵，趴在旁邊安靜地畫畫。\n偶爾抬頭看你一眼，就笑了。\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/drawing-beside-you-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/drawing-beside-you-reel-final.mp4",
+      "publishedAt": "2026-12-02T04:33:09.338Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "18118052405153748"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-04-waiting-at-door-instagram",
@@ -3518,5 +3527,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/pretend-phone-call-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-01T13:02:04.191Z"
+  "lastRunAt": "2026-12-02T04:31:35.832Z"
 }
