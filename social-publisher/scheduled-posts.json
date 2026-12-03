@@ -3435,9 +3435,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "聚會結束，大家都回家了。\n你關上門，房間突然安靜得有點過分。\n\n剛剛明明笑得很開心，\n現在卻有一種說不上來的空。\n\n這不代表剛才是假的。\n有些人，就是需要安靜的時候，才發現自己也會累。\n\n今晚什麼都不用想，\n泡杯熱的，讓那個空，慢慢過去。\n\n你有過熱鬧之後，突然低落的時候嗎？\n留言打「有」或「說不出來」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/quiet-after-gathering-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/quiet-after-gathering-quote.png",
+      "publishedAt": "2026-12-03T13:02:12.842Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122134159407372954",
+            "post_id": "1230312726828490_122134159425372954"
+          }
+        }
+      ]
     },
     {
       "id": "2026-11-28-folding-clothes-instagram",
@@ -3530,5 +3540,5 @@
       "pausedNote": "2026-12-02 Nora 目視驗收攔截：Reel 字幕跑版——句末「。」單獨換行成孤行，最後一行（含「」」）壓到底部「榮心紳語 InnerDialogueStudio」品牌標籤上；待 Shen 決定重做字幕 overlay 或調整"
     }
   ],
-  "lastRunAt": "2026-12-02T04:31:35.832Z"
+  "lastRunAt": "2026-12-03T13:02:07.670Z"
 }
