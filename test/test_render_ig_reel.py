@@ -12,6 +12,21 @@ SCRIPT = ROOT / "scripts" / "render_ig_reel.py"
 
 
 class RenderIgReelTest(unittest.TestCase):
+    def test_caption_layout_keeps_terminal_punctuation_and_brand_tag_clear(self):
+        spec = importlib.util.spec_from_file_location("render_ig_reel", SCRIPT)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+
+        layout = module.caption_layout([
+            "聽到鑰匙轉動的聲音，他立刻衝到門口。",
+            "你還沒脫鞋，就被一個大大的擁抱撞個滿懷。",
+        ])
+
+        self.assertTrue(all(not line.startswith(tuple(module.FORBIDDEN_LINE_START)) for line in layout["wrapped"]))
+        self.assertTrue(all(len(line) >= 5 for line in layout["wrapped"]))
+        self.assertGreaterEqual(layout["tag_y"], layout["text_bottom"] + 16)
+        self.assertGreater(layout["card_height"], layout["panel_bottom"])
+
     def test_renders_an_audio_stream_when_an_audio_file_is_provided(self):
         spec = importlib.util.spec_from_file_location("render_ig_reel", SCRIPT)
         module = importlib.util.module_from_spec(spec)

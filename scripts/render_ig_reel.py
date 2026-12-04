@@ -11,6 +11,10 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1080, 1350, 30
 FONT = "/System/Library/Fonts/STHeiti Medium.ttc"
+MAX_CAPTION_WIDTH = 850
+FORBIDDEN_LINE_START = "。，、；：！？．…）」』】〉》〕〗"
+CAPTION_OVERLAY_Y = 875
+MIN_ORPHAN_LINE_LENGTH = 5
 
 
 def run(command):
@@ -20,33 +24,67 @@ def run(command):
     return result
 
 
-def caption_card(lines, path):
-    card = Image.new("RGBA", (W, 360), (0, 0, 0, 0))
-    draw = ImageDraw.Draw(card)
+def wrap_caption_line(line, draw, font):
+    wrapped, current = [], ""
+    for character in line:
+        if current and draw.textlength(current + character, font=font) > MAX_CAPTION_WIDTH:
+            if character in FORBIDDEN_LINE_START:
+                current += character
+            else:
+                wrapped.append(current)
+                current = character
+        else:
+            current += character
+    if current:
+        wrapped.append(current)
+
+    for index in range(1, len(wrapped)):
+        while len(wrapped[index]) < MIN_ORPHAN_LINE_LENGTH and len(wrapped[index - 1]) > 1:
+            wrapped[index] = wrapped[index - 1][-1] + wrapped[index]
+            wrapped[index - 1] = wrapped[index - 1][:-1]
+    return wrapped
+
+
+def caption_layout(lines):
+    canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
     text_font = ImageFont.truetype(FONT, 48)
     tag_font = ImageFont.truetype(FONT, 28)
     wrapped = []
     for line in lines:
-        current = ""
-        for character in line:
-            if draw.textlength(current + character, font=text_font) > 850:
-                wrapped.append(current)
-                current = character
-            else:
-                current += character
-        if current:
-            wrapped.append(current)
+        wrapped.extend(wrap_caption_line(line, draw, text_font))
     line_height = 62
-    text_height = line_height * len(wrapped)
-    draw.rounded_rectangle((55, 25, 1025, min(320, text_height + 120)), radius=30, fill=(23, 62, 53, 205))
-    y = 52
-    for line in wrapped:
-        width = draw.textlength(line, font=text_font)
-        draw.text(((W - width) / 2, y), line, font=text_font, fill=(246, 240, 229, 255))
-        y += line_height
+    text_y = 52
+    glyph_bottom = draw.textbbox((0, 0), "測", font=text_font)[3]
+    text_bottom = text_y + (len(wrapped) - 1) * line_height + glyph_bottom
+    tag_y = text_bottom + 16
+    tag_bottom = tag_y + draw.textbbox((0, 0), "榮心紳語", font=tag_font)[3]
+    panel_bottom = tag_bottom + 25
+    return {
+        "wrapped": wrapped,
+        "text_y": text_y,
+        "text_bottom": text_bottom,
+        "tag_y": tag_y,
+        "panel_bottom": panel_bottom,
+        "card_height": panel_bottom + 25,
+        "text_font": text_font,
+        "tag_font": tag_font,
+    }
+
+
+def caption_card(lines, path):
+    layout = caption_layout(lines)
+    card = Image.new("RGBA", (W, layout["card_height"]), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(card)
+    draw.rounded_rectangle((55, 25, 1025, layout["panel_bottom"]), radius=30, fill=(23, 62, 53, 205))
+    y = layout["text_y"]
+    for line in layout["wrapped"]:
+        width = draw.textlength(line, font=layout["text_font"])
+        draw.text(((W - width) / 2, y), line, font=layout["text_font"], fill=(246, 240, 229, 255))
+        y += 62
     tag = "榮心紳語  InnerDialogueStudio"
-    width = draw.textlength(tag, font=tag_font)
-    draw.text(((W - width) / 2, min(274, text_height + 74)), tag, font=tag_font, fill=(201, 168, 106, 255))
+    width = draw.textlength(tag, font=layout["tag_font"])
+    draw.text(((W - width) / 2, layout["tag_y"]), tag, font=layout["tag_font"], fill=(201, 168, 106, 255))
     card.save(path)
 
 
@@ -72,7 +110,7 @@ def render_reel(image_path, output_path, captions, duration=15.0, audio_path=Non
         render_command = [
             "ffmpeg", "-y", "-i", str(base), "-loop", "1", "-i", str(card),
         ]
-        filter_complex = f"[0:v][1:v]overlay=0:900:enable='between(t,0.7,{duration})'[video]"
+        filter_complex = f"[0:v][1:v]overlay=0:{CAPTION_OVERLAY_Y}:enable='between(t,0.7,{duration})'[video]"
         if audio_path is not None:
             render_command.extend(["-stream_loop", "-1", "-i", str(audio_path)])
             filter_complex += f";[2:a]volume=0.18,atrim=duration={duration},asetpts=N/SR/TB[audio]"

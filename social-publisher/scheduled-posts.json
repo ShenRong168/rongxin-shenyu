@@ -3507,15 +3507,14 @@
       ]
     },
     {
-      "id": "2026-12-04-waiting-at-door-instagram",
-      "scheduledAt": "2026-12-04T12:30:00+08:00",
+      "id": "2026-12-10-waiting-at-door-instagram",
+      "scheduledAt": "2026-12-10T12:30:00+08:00",
       "platforms": [
         "instagram"
       ],
-      "status": "paused",
+      "status": "queued",
       "message": "聽到鑰匙轉動的聲音，他立刻衝到門口。\n你還沒脫鞋，就被一個大大的擁抱撞個滿懷。\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/waiting-at-door-reel-final.mp4",
-      "pausedNote": "2026-12-02 Nora 目視驗收攔截：Reel 字幕跑版——句末「。」單獨換行成孤行，最後一行（含「」」）壓到底部「榮心紳語 InnerDialogueStudio」品牌標籤上；待 Shen 決定重做字幕 overlay 或調整"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/waiting-at-door-reel-final.mp4"
     },
     {
       "id": "2026-12-06-toy-stethoscope-instagram",
@@ -3523,10 +3522,9 @@
       "platforms": [
         "instagram"
       ],
-      "status": "paused",
+      "status": "queued",
       "message": "他拿著玩具聽診器，認真地貼在你胸口。\n他說：「嗯，心跳很大聲，你很健康。」\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/toy-stethoscope-reel-final.mp4",
-      "pausedNote": "2026-12-02 Nora 目視驗收攔截：Reel 字幕跑版——句末「。」單獨換行成孤行，最後一行（含「」」）壓到底部「榮心紳語 InnerDialogueStudio」品牌標籤上；待 Shen 決定重做字幕 overlay 或調整"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/toy-stethoscope-reel-final.mp4"
     },
     {
       "id": "2026-12-08-pretend-phone-call-instagram",
@@ -3534,10 +3532,9 @@
       "platforms": [
         "instagram"
       ],
-      "status": "paused",
+      "status": "queued",
       "message": "他拿著積木當手機，學你講電話的樣子。\n你聽見他說：「好，我知道了，晚點回你。」\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/pretend-phone-call-reel-final.mp4",
-      "pausedNote": "2026-12-02 Nora 目視驗收攔截：Reel 字幕跑版——句末「。」單獨換行成孤行，最後一行（含「」」）壓到底部「榮心紳語 InnerDialogueStudio」品牌標籤上；待 Shen 決定重做字幕 overlay 或調整"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/pretend-phone-call-reel-final.mp4"
     }
   ],
   "lastRunAt": "2026-12-03T13:02:07.670Z"
