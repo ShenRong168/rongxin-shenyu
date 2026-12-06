@@ -3522,9 +3522,18 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "他拿著玩具聽診器，認真地貼在你胸口。\n他說：「嗯，心跳很大聲，你很健康。」\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/toy-stethoscope-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/toy-stethoscope-reel-final.mp4",
+      "publishedAt": "2026-12-06T04:32:37.684Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "17906491491376624"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-08-pretend-phone-call-instagram",
@@ -3537,5 +3546,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/pretend-phone-call-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-03T13:02:07.670Z"
+  "lastRunAt": "2026-12-06T04:31:35.389Z"
 }
