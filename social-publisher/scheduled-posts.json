@@ -3560,9 +3560,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "鬧鐘響了第三次，你還縮在被子裡。\n不是懶，是今天光想到要面對的事，就先累了。\n\n起不來的早上，不代表你沒用。\n只是心裡的電量，比身體先見底。\n\n今天先完成一件小事就好，\n起床、喝口溫水，其他的，慢慢來。\n\n你最近也有這種起不來的早上嗎？\n留言打「有」或「每天都是」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/hard-to-get-up-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/hard-to-get-up-quote.png",
+      "publishedAt": "2026-12-09T13:02:01.702Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122135127747372954",
+            "post_id": "1230312726828490_122135127765372954"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-11-read-no-reply-facebook",
@@ -3585,5 +3595,5 @@
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/harsh-inner-voice-quote.png"
     }
   ],
-  "lastRunAt": "2026-12-08T04:31:42.574Z"
+  "lastRunAt": "2026-12-09T13:01:55.564Z"
 }
