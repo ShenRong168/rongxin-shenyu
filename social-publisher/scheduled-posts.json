@@ -3555,8 +3555,8 @@
       ]
     },
     {
-      "id": "2026-12-08-hard-to-get-up-facebook",
-      "scheduledAt": "2026-12-08T21:00:00+08:00",
+      "id": "2026-12-09-hard-to-get-up-facebook",
+      "scheduledAt": "2026-12-09T21:00:00+08:00",
       "platforms": [
         "facebook"
       ],
@@ -3565,8 +3565,8 @@
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/hard-to-get-up-quote.png"
     },
     {
-      "id": "2026-12-10-read-no-reply-facebook",
-      "scheduledAt": "2026-12-10T21:00:00+08:00",
+      "id": "2026-12-11-read-no-reply-facebook",
+      "scheduledAt": "2026-12-11T21:00:00+08:00",
       "platforms": [
         "facebook"
       ],
@@ -3575,15 +3575,14 @@
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/read-no-reply-quote.png"
     },
     {
-      "id": "2026-12-12-harsh-inner-voice-facebook",
-      "scheduledAt": "2026-12-12T21:00:00+08:00",
+      "id": "2026-12-13-harsh-inner-voice-facebook",
+      "scheduledAt": "2026-12-13T21:00:00+08:00",
       "platforms": [
         "facebook"
       ],
       "status": "queued",
       "message": "朋友搞砸了，你會說「沒關係，下次就好」。\n換成自己搞砸，你在心裡罵了一整晚。\n\n「怎麼這麼笨」\n「早就該想到」\n「又來了」\n\n如果這些話，你不會對別人說，\n那也不必一直對自己說。\n\n今晚試試看，用安慰朋友的語氣，跟自己說一次話。\n\n你心裡最常對自己說的那句話是什麼？\n留言打「有」或「不敢說」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/harsh-inner-voice-quote.png"
-    }
     }
   ],
   "lastRunAt": "2026-12-08T04:31:42.574Z"
