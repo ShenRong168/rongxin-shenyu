@@ -3512,9 +3512,18 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "聽到鑰匙轉動的聲音，他立刻衝到門口。\n你還沒脫鞋，就被一個大大的擁抱撞個滿懷。\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/waiting-at-door-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/waiting-at-door-reel-final.mp4",
+      "publishedAt": "2026-12-10T04:32:19.688Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "18125466626285006"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-06-toy-stethoscope-instagram",
@@ -3625,5 +3634,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/blanket-secret-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-09T13:01:55.564Z"
+  "lastRunAt": "2026-12-10T04:31:45.114Z"
 }
