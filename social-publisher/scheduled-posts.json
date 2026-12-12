@@ -3619,9 +3619,18 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "他對著窗戶呵一口氣，用手指畫了一個笑臉。\n「這是你，」他說，「你今天也要笑喔。」\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/foggy-window-drawing-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/foggy-window-drawing-reel-final.mp4",
+      "publishedAt": "2026-12-12T04:32:26.021Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "18114170672230938"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-14-hand-in-pocket-instagram",
@@ -3644,5 +3653,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/blanket-secret-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-11T13:01:43.789Z"
+  "lastRunAt": "2026-12-12T04:31:33.602Z"
 }
