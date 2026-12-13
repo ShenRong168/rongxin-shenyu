@@ -3609,9 +3609,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "朋友搞砸了，你會說「沒關係，下次就好」。\n換成自己搞砸，你在心裡罵了一整晚。\n\n「怎麼這麼笨」\n「早就該想到」\n「又來了」\n\n如果這些話，你不會對別人說，\n那也不必一直對自己說。\n\n今晚試試看，用安慰朋友的語氣，跟自己說一次話。\n\n你心裡最常對自己說的那句話是什麼？\n留言打「有」或「不敢說」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/harsh-inner-voice-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/harsh-inner-voice-quote.png",
+      "publishedAt": "2026-12-13T13:01:45.132Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122135649255372954",
+            "post_id": "1230312726828490_122135649273372954"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-12-foggy-window-drawing-instagram",
@@ -3653,5 +3663,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/blanket-secret-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-12T04:31:33.602Z"
+  "lastRunAt": "2026-12-13T13:01:39.242Z"
 }
