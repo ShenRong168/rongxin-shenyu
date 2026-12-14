@@ -3648,9 +3648,16 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "failed",
       "message": "他的小手凍得紅紅的，悄悄鑽進你的口袋。\n你握住他，兩個人的手一起慢慢變暖。\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/hand-in-pocket-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/hand-in-pocket-reel-final.mp4",
+      "publishedAt": "2026-12-14T04:31:36.068Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "error": "An unknown error has occurred."
+        }
+      ]
     },
     {
       "id": "2026-12-16-blanket-secret-instagram",
@@ -3663,5 +3670,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/blanket-secret-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-13T13:01:39.242Z"
+  "lastRunAt": "2026-12-14T04:31:28.853Z"
 }
