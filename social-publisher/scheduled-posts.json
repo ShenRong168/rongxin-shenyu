@@ -3686,9 +3686,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "年底了，朋友圈都在約聚餐、約跨年。\n你看著訊息，心裡想的卻是：\n今天，我只想待在家。\n\n不是不合群。\n也不是沒有人可以約。\n你只是這陣子，需要把力氣留給自己。\n\n想待在家，也是一種被允許的選擇。\n\n你最近一次想推掉邀約，是什麼時候？\n留言打「剛推掉」或「正在猶豫」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/just-want-to-stay-home-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/just-want-to-stay-home-quote.png",
+      "publishedAt": "2026-12-17T13:02:48.407Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122136248385372954",
+            "post_id": "1230312726828490_122136248403372954"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-19-dont-know-what-i-want-facebook",
@@ -3701,5 +3711,5 @@
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/dont-know-what-i-want-quote.png"
     }
   ],
-  "lastRunAt": "2026-12-17T04:32:06.463Z"
+  "lastRunAt": "2026-12-17T13:02:43.579Z"
 }
