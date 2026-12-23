@@ -3765,10 +3765,19 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "他雙手藏在背後，笑得眼睛都瞇起來。\n你說：「是什麼？」他把一張歪歪的卡片遞過來。\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/surprise-card-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/surprise-card-reel-final.mp4",
+      "publishedAt": "2026-12-23T04:33:28.258Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "18227684491351364"
+          }
+        }
+      ]
     }
   ],
-  "lastRunAt": "2026-12-22T04:31:47.587Z"
+  "lastRunAt": "2026-12-23T04:31:46.056Z"
 }
