@@ -3777,6 +3777,16 @@
           }
         }
       ]
+    },
+    {
+      "id": "2026-12-24-scrolling-others-christmas-facebook",
+      "scheduledAt": "2026-12-24T21:00:00+08:00",
+      "platforms": [
+        "facebook"
+      ],
+      "status": "queued",
+      "message": "今晚的動態，大概都是餐廳、禮物、合照。\n你一張一張滑過去，順手按了幾個讚。\n\n然後看了看自己這邊，\n桌上是剛吃完的便當，電視開著，沒在看。\n\n其實你也沒有過得不好。\n只是滑著滑著，心裡忽然有點冷。\n\n把手機放遠一點吧。\n去倒杯熱的，今晚這樣過，也很好。\n\n你今晚是怎麼過的？\n留言打「在家」或「還在忙」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/scrolling-others-christmas-quote.png"
     }
   ],
   "lastRunAt": "2026-12-23T04:31:46.056Z"
