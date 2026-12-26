@@ -3824,9 +3824,18 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "他喝了一大口熱可可，嘴唇上多了一圈小鬍子。\n他抬起頭，一臉認真地說：「我現在是爸爸了。」\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/hot-cocoa-mustache-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/hot-cocoa-mustache-reel-final.mp4",
+      "publishedAt": "2026-12-26T04:33:04.543Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "17995537235866901"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-28-new-calendar-heart-instagram",
@@ -3849,5 +3858,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/countdown-practice-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-24T13:01:55.116Z"
+  "lastRunAt": "2026-12-26T04:32:06.291Z"
 }
