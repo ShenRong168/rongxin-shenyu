@@ -3804,9 +3804,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "幫家人挑東西，你看了喜歡就結帳。\n輪到自己，同一件放在購物車裡，放了三個禮拜。\n\n「舊的還能用。」\n「等打折再說。」\n「好像也沒有那麼需要。」\n\n最後你把它刪掉，還覺得自己很理性。\n\n有時候省下來的不只是錢，\n還有那句「我也想要」。\n\n這個週末，挑一件小小的，買給自己。\n\n你的購物車裡，現在放著什麼？\n留言打「有」或「剛刪掉」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/hesitate-for-myself-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/hesitate-for-myself-quote.png",
+      "publishedAt": "2026-12-26T13:02:08.437Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122137649973372954",
+            "post_id": "1230312726828490_122137649991372954"
+          }
+        }
+      ]
     },
     {
       "id": "2026-12-28-photo-from-january-facebook",
@@ -3858,5 +3868,5 @@
       "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/countdown-practice-reel-final.mp4"
     }
   ],
-  "lastRunAt": "2026-12-26T04:32:06.291Z"
+  "lastRunAt": "2026-12-26T13:02:04.101Z"
 }
