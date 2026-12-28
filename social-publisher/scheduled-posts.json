@@ -3883,7 +3883,8 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "paused",
+      "pausedNote": "2026-12-28 Nora 目視驗收：圖面與文案無誤，但 commit c3b5cd1 未推送、公開圖片網址 404；待 Shen 確認推送恢復且網址回 200 後再改回 queued",
       "message": "大家都在發新年目標。\n你打開備忘錄，打上「今年我要」，然後停在那裡。\n\n運動、存錢、學點什麼。\n寫了又刪，因為去年好像也寫過。\n\n想不出來，也沒關係。\n一年很長，不用今天就決定好。\n\n先寫一件不想再勉強自己的事，也算。\n\n你今年寫目標了嗎？\n留言打「寫了」或「還空著」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/blank-new-year-goals-quote.png"
     }
