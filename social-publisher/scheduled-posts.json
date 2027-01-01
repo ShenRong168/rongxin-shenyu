@@ -3921,9 +3921,19 @@
       "platforms": [
         "facebook"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "大家都在發新年目標。\n你打開備忘錄，打上「今年我要」，然後停在那裡。\n\n運動、存錢、學點什麼。\n寫了又刪，因為去年好像也寫過。\n\n想不出來，也沒關係。\n一年很長，不用今天就決定好。\n\n先寫一件不想再勉強自己的事，也算。\n\n你今年寫目標了嗎？\n留言打「寫了」或「還空著」。\n\n#榮心紳語 #InnerDialogueStudio #安全的陌生人 #內在對話",
-      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/blank-new-year-goals-quote.png"
+      "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/blank-new-year-goals-quote.png",
+      "publishedAt": "2027-01-01T13:02:22.334Z",
+      "results": [
+        {
+          "platform": "facebook",
+          "result": {
+            "id": "122138755365372954",
+            "post_id": "1230312726828490_122138755383372954"
+          }
+        }
+      ]
     },
     {
       "id": "2027-01-03-clothes-on-the-chair-facebook",
@@ -3936,5 +3946,5 @@
       "imageUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/clothes-on-the-chair-quote.png"
     }
   ],
-  "lastRunAt": "2026-12-30T13:02:02.556Z"
+  "lastRunAt": "2027-01-01T13:02:16.502Z"
 }
