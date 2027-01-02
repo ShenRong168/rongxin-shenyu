@@ -3951,10 +3951,19 @@
       "platforms": [
         "instagram"
       ],
-      "status": "queued",
+      "status": "published",
       "message": "天剛亮，他就跑來搖你。\n「新年快樂！我是第一個跟你說的嗎？」\n\n如果這一幕也讓你想起家裡的溫暖時刻，按個讚吧。\n\n#親子日常 #溫馨時刻 #榮心紳語",
-      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/first-new-year-greeting-reel-final.mp4"
+      "videoUrl": "https://shenrong168.github.io/rongxin-shenyu/assets/ig-characters/reels/first-new-year-greeting-reel-final.mp4",
+      "publishedAt": "2027-01-02T04:33:30.383Z",
+      "results": [
+        {
+          "platform": "instagram",
+          "result": {
+            "id": "18085720964395527"
+          }
+        }
+      ]
     }
   ],
-  "lastRunAt": "2027-01-01T13:02:16.502Z"
+  "lastRunAt": "2027-01-02T04:31:55.349Z"
 }
